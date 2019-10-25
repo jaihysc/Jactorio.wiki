@@ -1,1 +1,3 @@
-Welcome to the Jactorio wiki!
+# Jactorio
+
+## [Weekly devlog](https://github.com/jaihysc/Jactorio/wiki/Devlog)
