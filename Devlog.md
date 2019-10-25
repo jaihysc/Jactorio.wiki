@@ -1,0 +1,61 @@
+# Devlog
+
+Weekly updates of the process on Jactorio
+
+## September 2019
+
+### September 6, 2019
+
+* Setup OpenGL
+
+![Setup OpenGL](https://media.discordapp.net/attachments/566806892060606465/621856836773085214/unknown.png?width=812&height=457)
+
+### September 13, 2019
+
+* Made square color changing
+* Moved openGL calls into classes
+
+![Color changing square](https://media.discordapp.net/attachments/566806892060606465/622401815383769088/unknown.png?width=812&height=457)
+
+### September 20, 2019
+
+* Added texture rendering
+
+![2 Jactorio logos](https://imgur.com/aS6TxFx.gif)
+
+https://imgur.com/aS6TxFx.gif
+
+### September 27, 2019
+
+* Optimized to single OpenGL draw call
+* Laptop died :( *was later resurrected*
+
+## October 2019
+
+### October 4, 2019
+
+* Created rudimentary rendering grid
+
+![Shreks in a grid](https://media.discordapp.net/attachments/566806892060606465/629757844404568074/10-4-19.png?width=812&height=457)
+
+### October 11, 2019
+
+* Added zoom
+* Created spritemap generator in preparation for multi image rendering
+
+![Tiles in a grid](https://media.discordapp.net/attachments/566806892060606465/633107984259743744/10-11-19.png?width=812&height=457)
+
+### October 18, 2019
+
+* Created parser to load media from paths under an internal name
+
+### October 25, 2019
+
+* Added resizable window
+* Added fullscreen capability
+
+![Window resizing](https://i.imgur.com/3y8VNVZ.gif)
+
+https://i.imgur.com/3y8VNVZ.gif
+
+## November, 2019
