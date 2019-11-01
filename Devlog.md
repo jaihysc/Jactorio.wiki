@@ -59,3 +59,9 @@ https://imgur.com/aS6TxFx.gif
 https://i.imgur.com/3y8VNVZ.gif
 
 ## November, 2019
+
+### November 1, 2019
+
+* Added multi-texture rendering
+
+![Multi textures](https://i.imgur.com/msHIlWn.png)
