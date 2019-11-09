@@ -65,3 +65,9 @@ https://i.imgur.com/3y8VNVZ.gif
 * Added multi-texture rendering
 
 ![Multi textures](https://i.imgur.com/msHIlWn.png)
+
+## November 8, 2019
+
+* Added embedded Python interpreter for dynamic loading of ["prototypes"](https://wiki.factorio.com/Prototype_definitions)
+
+![Embedded python](https://i.imgur.com/LzUdl7O.png)
