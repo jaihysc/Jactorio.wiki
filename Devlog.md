@@ -71,3 +71,10 @@ https://i.imgur.com/3y8VNVZ.gif
 * Added embedded Python interpreter for dynamic loading of ["prototypes"](https://wiki.factorio.com/Prototype_definitions)
 
 ![Embedded python](https://i.imgur.com/LzUdl7O.png)
+
+## November 15, 2019
+
+* Added input system
+* Added ability to move through the world (Currently just the same tiles)
+
+![Moving through the world](https://i.imgur.com/wYSHqcu.jpg)
