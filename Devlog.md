@@ -78,3 +78,11 @@ https://i.imgur.com/3y8VNVZ.gif
 * Added ability to move through the world (Currently just the same tiles)
 
 ![Moving through the world](https://i.imgur.com/wYSHqcu.jpg)
+
+## November 22, 2019
+
+* Added world generator
+
+![Generated world](https://i.imgur.com/ZHZFOHs.gif)
+
+https://i.imgur.com/ZHZFOHs.gif
