@@ -86,3 +86,14 @@ https://i.imgur.com/3y8VNVZ.gif
 ![Generated world](https://i.imgur.com/ZHZFOHs.gif)
 
 https://i.imgur.com/ZHZFOHs.gif
+
+## November 29, 2019
+
+* Added Python API for world generator
+* Various other small improvements behind the scenes
+   * Fixed black lines from spritemap leaking
+   * Fixed memory leaks generating worlds
+
+![Python file for current world generation](https://i.imgur.com/ll9JiDg.png)
+
+## December 2019
