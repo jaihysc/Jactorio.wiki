@@ -66,20 +66,20 @@ https://i.imgur.com/3y8VNVZ.gif
 
 ![Multi textures](https://i.imgur.com/msHIlWn.png)
 
-## November 8, 2019
+### November 8, 2019
 
 * Added embedded Python interpreter for dynamic loading of ["prototypes"](https://wiki.factorio.com/Prototype_definitions)
 
 ![Embedded python](https://i.imgur.com/LzUdl7O.png)
 
-## November 15, 2019
+### November 15, 2019
 
 * Added input system
 * Added ability to move through the world (Currently just the same tiles)
 
 ![Moving through the world](https://i.imgur.com/wYSHqcu.jpg)
 
-## November 22, 2019
+### November 22, 2019
 
 * Added world generator
 
@@ -87,7 +87,7 @@ https://i.imgur.com/3y8VNVZ.gif
 
 https://i.imgur.com/ZHZFOHs.gif
 
-## November 29, 2019
+### November 29, 2019
 
 * Added Python API for world generator
 * Various other small improvements behind the scenes
@@ -97,3 +97,11 @@ https://i.imgur.com/ZHZFOHs.gif
 ![Python file for current world generation](https://i.imgur.com/ll9JiDg.png)
 
 ## December 2019
+
+### December 6, 2019
+
+* Optimized CPU usage (40% -> ~1%)
+* Extended debug menu
+* Added a logo to the window tab
+
+![Debug menu](https://i.imgur.com/Id2YEPQ.png)
