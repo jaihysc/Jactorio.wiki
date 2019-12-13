@@ -105,3 +105,9 @@ https://i.imgur.com/ZHZFOHs.gif
 * Added a logo to the window tab
 
 ![Debug menu](https://i.imgur.com/Id2YEPQ.png)
+
+### December 13, 2019
+
+* Worked on mouse selection of tiles
+
+The mouse tile selection is not quite ready yet, it will be complete next week
