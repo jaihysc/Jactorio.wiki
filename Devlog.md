@@ -111,3 +111,14 @@ https://i.imgur.com/ZHZFOHs.gif
 * Worked on mouse selection of tiles
 
 The mouse tile selection is not quite ready yet, it will be complete next week
+
+### December 20(21), 2019
+
+* Added world collisions
+* Added mouse selection
+
+Missed Friday for my mouse selection, finally got it to work today on Saturday. It is definitely harder than it first seems.
+
+![Mouse selection](https://i.imgur.com/gSFgq6L.gif)
+
+https://i.imgur.com/gSFgq6L.gif
