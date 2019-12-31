@@ -1,6 +1,8 @@
-# Devlog
+# Devlog 2019
 
 Weekly updates of the process on Jactorio
+
+I recommend viewing the page in an external viewer as Github does not show the animated images - [markdown](https://raw.githubusercontent.com/wiki/jaihysc/Jactorio/Devlog.md)
 
 ## September 2019
 
@@ -122,3 +124,13 @@ Missed Friday for my mouse selection, finally got it to work today on Saturday. 
 ![Mouse selection](https://i.imgur.com/gSFgq6L.gif)
 
 https://i.imgur.com/gSFgq6L.gif
+
+### December 26(30)
+
+* Added inventory system
+
+This is the final week for the year of 2019, in 2020 I wish to achieve the basic mechanics within the factory such as belts and assembly machines.
+
+![Inventory](https://i.imgur.com/7o0yU0p.gif)
+
+https://i.imgur.com/7o0yU0p.gif
