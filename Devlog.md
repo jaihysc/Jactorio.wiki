@@ -7,3 +7,15 @@ Weekly updates of the process on Jactorio
 I recommend viewing the page in an external viewer as Github does not show the animated images - [markdown](https://raw.githubusercontent.com/wiki/jaihysc/Jactorio/Devlog.md)
 
 ## January
+
+### January 3
+
+I spent the majority of this week cleaning up the Python API in preparation for entities. The main issue was the need to add every Prototype constructed to data_raw. This resulted in the need for large amounts of code to add some of the more derived Prototypes, consider the 2 functions below for adding a Tile:
+
+![Python Comparision](https://i.imgur.com/F106qVz.png)
+
+*Left: Prior to the new Python API | Right: Current Python API*
+
+This has been changed such that constructing a new prototype `j.add(c.---)` automatically adds it to data_raw, returning a reference to the added prototype to Python.
+
+There is also the ability to chain property initialization `.prop(val).prop2(val2)` done with settlers that return a reference to itself. To read values, add a underscore `_` in front of the property, the above to read becomes `x = ._prop` and `y = ._prop2`
