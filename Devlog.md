@@ -6,9 +6,7 @@ Weekly updates of the process on Jactorio
 
 I recommend viewing the page in an external viewer as Github does not show the animated images - [markdown](https://raw.githubusercontent.com/wiki/jaihysc/Jactorio/Devlog.md)
 
-## January
-
-### January 3
+## January 3
 
 I spent the majority of this week cleaning up the Python API in preparation for entities. The main issue was the need to add every Prototype constructed to data_raw. This resulted in the need for large amounts of code to add some of the more derived Prototypes, consider the 2 functions below for adding a Tile:
 
@@ -19,3 +17,11 @@ I spent the majority of this week cleaning up the Python API in preparation for 
 This has been changed such that constructing a new prototype `j.add(c.---)` automatically adds it to data_raw, returning a reference to the added prototype to Python.
 
 There is also the ability to chain property initialization `.prop(val).prop2(val2)` done with settlers that return a reference to itself. To read values, add a underscore `_` in front of the property, the above to read becomes `x = ._prop` and `y = ._prop2`
+
+## January 10
+
+This week's work was on the placement and pickup of entities. The placement logic is essentially complete, while the pickup still needs to return the item to the player's inventory.
+
+![Entity placement](https://i.imgur.com/P2eYrYV.gif)
+
+There are still a few little tweaks I will add in the future, such as giving transparency to the preview entity and having one large selection cursor for multi-tile entities instead of many small ones.
