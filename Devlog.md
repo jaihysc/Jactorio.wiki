@@ -25,3 +25,11 @@ This week's work was on the placement and pickup of entities. The placement logi
 ![Entity placement](https://i.imgur.com/P2eYrYV.gif)
 
 There are still a few little tweaks I will add in the future, such as giving transparency to the preview entity and having one large selection cursor for multi-tile entities instead of many small ones.
+
+## January 17
+
+Added a recipe menu
+
+![Recipe menu](https://i.imgur.com/ycUIl93.png)
+
+There were also various improvements behind the scenes which should improve performance and allow for the implementation of features in the future. They will be mentioned as they are utilized in future weeks.
