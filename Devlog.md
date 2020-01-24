@@ -38,6 +38,6 @@ There were also various improvements behind the scenes which should improve perf
 
 Added the fundamental inventory crafting mechanisms and gui features this week, see below:
 
-![Crafting](https://i.imgur.com/jqkEX0T.gif)
+![Crafting](https://i.imgur.com/lgJntOg.gif)
 
 It supports recursively crafting any ingredients needed for the final product. There is still the need to implement a queue next week so the crafting times are not instant. When an items is hovered, it will show the raw materials needed, craftable ingredients and missing ingredients.
