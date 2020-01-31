@@ -41,3 +41,9 @@ Added the fundamental inventory crafting mechanisms and gui features this week, 
 ![Crafting](https://i.imgur.com/lgJntOg.gif)
 
 It supports recursively crafting any ingredients needed for the final product. There is still the need to implement a queue next week so the crafting times are not instant. When an items is hovered, it will show the raw materials needed, craftable ingredients and missing ingredients.
+
+## January 31
+
+The crafting queue unfinished from last week was implemented this week. In addition, the ability to extract resources was also added. This was a far more complex process than I imagined as it required tiles to store unique data, which was previously not possible. It is done however, and it can be seen in the video below.
+
+![Resource extraction and crafting queue](https://i.imgur.com/1p5vKaI.gif)
