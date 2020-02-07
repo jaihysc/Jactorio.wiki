@@ -47,3 +47,9 @@ It supports recursively crafting any ingredients needed for the final product. T
 The crafting queue unfinished from last week was implemented this week. In addition, the ability to extract resources was also added. This was a far more complex process than I imagined as it required tiles to store unique data, which was previously not possible. It is done however, and it can be seen in the video below.
 
 ![Resource extraction and crafting queue](https://i.imgur.com/1p5vKaI.gif)
+
+## Feburary 7
+
+The core functionality of the player and its inventories has now been implemented. With this, tiles can now hold unique data, which allowed for containers to be implemented. In further weeks, tiles holding unique data will be built upon to allow items to exist as entities in the world and later on belts.
+
+![Container inventory](http://i.imgur.com/EmQY5eL.gif)
