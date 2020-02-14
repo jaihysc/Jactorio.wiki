@@ -53,3 +53,19 @@ The crafting queue unfinished from last week was implemented this week. In addit
 The core functionality of the player and its inventories has now been implemented using last week's addition of tiles holding unique data, which allowed for containers to be implemented. In further weeks, tiles holding unique data will be built upon to allow items to exist as entities in the world and later on belts.
 
 ![Container inventory](http://i.imgur.com/EmQY5eL.gif)
+
+## Feburary 14
+
+Introduced early belt logic:
+
+![Belt logic](https://i.imgur.com/50P3HV0.gif)
+
+My implementation was inspired by the various FFF posts by the Factorio team, notably: [FFF-82](https://factorio.com/blog/post/fff-82), [FFF-176](https://factorio.com/blog/post/fff-176)
+
+The items on the belts are designed to be as small as possible in terms of memory footprint. Knowing only their position and pointer to its Sprite. When updating belt logic for each chunk, each item's positions is matched against a std::map to determine if the item's direction needs to update (See below).
+
+![Item update points](https://i.imgur.com/3cKZpm8.png)
+
+There are 4 locations outlined in yellow, when the item's world coordinates are matched against any of these 4 locations, their movement direction are updated.
+
+The procedure above should provide an acceptable time complexity of O(logn) as the number of item direction update points grow and O(n) as item counts grow.
