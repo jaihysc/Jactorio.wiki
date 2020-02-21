@@ -69,3 +69,14 @@ The items on the belts are designed to be as small as possible in terms of memor
 There are 4 locations outlined in yellow, when the item's world coordinates are matched against any of these 4 locations, their movement direction are updated.
 
 The procedure above should provide an acceptable time complexity of O(logn) as the number of item direction update points grow and O(n) as item counts grow.
+
+## Feburary 21
+
+Completed the movement of items using transport line update locations, they can now move items across chunk boundaries, see below:
+
+![Circular transport line](https://i.imgur.com/YVhXDds.gif)
+
+However, this is highly inefficient as each item must be iterated through and checked for updates. Thus, work began on grouping transport lines into "segments". See [FFF-176](https://factorio.com/blog/post/fff-176) for more details.
+
+
+
