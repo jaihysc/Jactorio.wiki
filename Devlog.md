@@ -70,7 +70,7 @@ There are 4 locations outlined in yellow, when the item's world coordinates are 
 
 The procedure above should provide an acceptable time complexity of O(logn) as the number of item direction update points grow and O(n) as item counts grow.
 
-## February21
+## February 21
 
 Completed the movement of items using transport line update locations, they can now move items across chunk boundaries, see below:
 
