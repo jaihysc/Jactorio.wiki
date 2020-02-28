@@ -48,13 +48,13 @@ The crafting queue unfinished from last week was implemented this week. In addit
 
 ![Resource extraction and crafting queue](https://i.imgur.com/1p5vKaI.gif)
 
-## Feburary 7
+## February 7
 
 The core functionality of the player and its inventories has now been implemented using last week's addition of tiles holding unique data, which allowed for containers to be implemented. In further weeks, tiles holding unique data will be built upon to allow items to exist as entities in the world and later on belts.
 
 ![Container inventory](http://i.imgur.com/EmQY5eL.gif)
 
-## Feburary 14
+## February 14
 
 Introduced early belt logic:
 
@@ -70,7 +70,7 @@ There are 4 locations outlined in yellow, when the item's world coordinates are 
 
 The procedure above should provide an acceptable time complexity of O(logn) as the number of item direction update points grow and O(n) as item counts grow.
 
-## Feburary 21
+## February21
 
 Completed the movement of items using transport line update locations, they can now move items across chunk boundaries, see below:
 
@@ -78,5 +78,10 @@ Completed the movement of items using transport line update locations, they can 
 
 However, this is highly inefficient as each item must be iterated through and checked for updates. Thus, work began on grouping transport lines into "segments". See [FFF-176](https://factorio.com/blog/post/fff-176) for more details.
 
+## February 28
 
+Through this week's work, the transport lines are now grouped by segments moving in one direction. In addition to the far superior performance in terms of logic updates, this has allowed for additional features to be implemented: 
 
+![Item collisions](http://i.imgur.com/A1hZOAB.gif)
+
+Items now have "collision", where they will maintain a set gap from the previous item. By not storing the item's positions as world coordinates, when rendering, the positions of these items can be freely interpolated, allowing for animations or curved corners which are purely aesthetic.
