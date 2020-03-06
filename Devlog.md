@@ -85,3 +85,17 @@ Through this week's work, the transport lines are now grouped by segments moving
 ![Item collisions](http://i.imgur.com/A1hZOAB.gif)
 
 Items now have "collision", where they will maintain a set gap from the previous item. By not storing the item's positions as world coordinates, when rendering, the positions of these items can be freely interpolated, allowing for animations or curved corners which are purely aesthetic.
+
+## March 6
+
+Fixed various bugs surrounding transport lines this week, mainly the issue of floating point inaccuracies which breaks the determinism of the transport lines. 
+
+![Floating point inaccuracies](https://i.imgur.com/yOaZHuJ.gif)
+
+To fix this, they have been replaced with a fixed precision decimal data type. Allowing for the introduction of stopping when the target transport line has stopped.
+
+![Transport line stopping](http://i.imgur.com/Z2VGeQi.gif)
+
+Transport lines also now support higher speeds and invisible items (for underground belts).
+
+![Transport line with invisible segment](https://i.imgur.com/h99iSs9.gif)
