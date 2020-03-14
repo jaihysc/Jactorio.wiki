@@ -99,3 +99,14 @@ To fix this, they have been replaced with a fixed precision decimal data type. A
 Transport lines also now support higher speeds and invisible items (for underground belts).
 
 ![Transport line with invisible segment](https://i.imgur.com/h99iSs9.gif)
+
+## March 13
+
+Added the ability for transport lines to feed onto a single side of a target transport line.
+
+![Transport lines feeding onto one](https://i.imgur.com/nNha2Ad.gif)
+
+Work has also begun this week on refactoring existingfiles for two goals:
+  - Completing various outlying tasks marked TODO
+  - Refactoring static namespace functions and variables within `jactorio::game` into class instances
+  - Enforcing a single uniform code style
