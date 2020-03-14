@@ -106,7 +106,7 @@ Added the ability for transport lines to feed onto a single side of a target tra
 
 ![Transport lines feeding onto one](https://i.imgur.com/nNha2Ad.gif)
 
-Work has also begun this week on refactoring existingfiles for two goals:
+Work has also begun this week on refactoring existingfiles for three goals:
   - Completing various outlying tasks marked TODO
   - Refactoring static namespace functions and variables within `jactorio::game` into class instances
   - Enforcing a single uniform code style
