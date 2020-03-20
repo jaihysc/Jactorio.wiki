@@ -110,3 +110,9 @@ Work has also begun this week on refactoring existingfiles for three goals:
   - Completing various outlying tasks marked TODO
   - Refactoring static namespace functions and variables within `jactorio::game` into class instances
   - Enforcing a single uniform code style
+
+## March 20
+
+Refactoring work from last week was completed, added the ability to render spritemap sections and rotating entities:
+
+![Rotating entities](https://i.imgur.com/HOAyZXy.gif)
