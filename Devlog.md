@@ -52,7 +52,7 @@ The crafting queue unfinished from last week was implemented this week. In addit
 
 The core functionality of the player and its inventories has now been implemented using last week's addition of tiles holding unique data, which allowed for containers to be implemented. In further weeks, tiles holding unique data will be built upon to allow items to exist as entities in the world and later on belts.
 
-![Container inventory](http://i.imgur.com/EmQY5eL.gif)
+![Container inventory](https://i.imgur.com/EmQY5eL.gif)
 
 ## February 14
 
