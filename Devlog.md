@@ -116,3 +116,11 @@ Work has also begun this week on refactoring existingfiles for three goals:
 Refactoring work from last week was completed, added the ability to render spritemap sections and rotating entities:
 
 ![Rotating entities](https://i.imgur.com/HOAyZXy.gif)
+
+## March 27
+
+Added the ability to manually place transport lines of arbitrary shapes in the game world. Prior to this, all transport lines were hard coded for demonstrations and testing.
+
+![Transport line placement](https://i.imgur.com/s4M3lWK.gif)
+
+The placement logic still is not perfect as the items would occasionally get stuck in certain orientations, but the transport lines are almost complete!
