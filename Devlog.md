@@ -124,3 +124,9 @@ Added the ability to manually place transport lines of arbitrary shapes in the g
 ![Transport line placement](https://i.imgur.com/s4M3lWK.gif)
 
 The placement logic still is not perfect as the items would occasionally get stuck in certain orientations, but the transport lines are almost complete!
+
+## April 3
+
+Fixed a variety of transport line placement related bugs from last week. In addition to adding the ability to remove transport lines.
+
+![Transport line removal](https://i.imgur.com/B41HE7a.gif)
