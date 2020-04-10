@@ -130,3 +130,11 @@ The placement logic still is not perfect as the items would occasionally get stu
 Fixed a variety of transport line placement related bugs from last week. In addition to adding the ability to remove transport lines.
 
 ![Transport line removal](https://i.imgur.com/B41HE7a.gif)
+
+### April 10
+
+With transport lines being essentially complete except for optimizations which will be done later, this week's work focused on adding the first link in Factorio's supply chain: **Mining drills**.
+
+![Mining drills](https://i.imgur.com/kZxO2Yc.gif)
+
+They still have a few weeks of work remaining before they are complete. Being able to be rotated, removing resources after extracting a set amount and outputting onto transport belts.
