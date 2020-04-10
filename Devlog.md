@@ -82,7 +82,7 @@ However, this is highly inefficient as each item must be iterated through and ch
 
 Through this week's work, the transport lines are now grouped by segments moving in one direction. In addition to the far superior performance in terms of logic updates, this has allowed for additional features to be implemented: 
 
-![Item collisions](http://i.imgur.com/A1hZOAB.gif)
+![Item collisions](https://i.imgur.com/A1hZOAB.gif)
 
 Items now have "collision", where they will maintain a set gap from the previous item. By not storing the item's positions as world coordinates, when rendering, the positions of these items can be freely interpolated, allowing for animations or curved corners which are purely aesthetic.
 
@@ -94,7 +94,7 @@ Fixed various bugs surrounding transport lines this week, mainly the issue of fl
 
 To fix this, they have been replaced with a fixed precision decimal data type. Allowing for the introduction of stopping when the target transport line has stopped.
 
-![Transport line stopping](http://i.imgur.com/Z2VGeQi.gif)
+![Transport line stopping](https://i.imgur.com/Z2VGeQi.gif)
 
 Transport lines also now support higher speeds and invisible items (for underground belts).
 
