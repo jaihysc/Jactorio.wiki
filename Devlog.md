@@ -143,4 +143,4 @@ They still have a few weeks of work remaining before they are complete. Being ab
 
 Some more work on mining drills this week, which are now complete. Next up is fixing a few more newly discovered bugs with how transport lines behave.
 
-![Completed mining drills](https://imgur.com/a/XFJv0PO)
+![Completed mining drills](https://i.imgur.com/2Zs9nTH.gif)
