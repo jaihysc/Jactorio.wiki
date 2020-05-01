@@ -148,3 +148,13 @@ Some more work on mining drills this week, which are now complete. Next up is fi
 ## April 24
 
 Tidied up project source files and merged resource drills with master branch. See [pr-5](https://github.com/jaihysc/Jactorio/pull/5)
+
+## May 1
+
+With Resource Drills complete, next up on the list are inserters. However, since factory does not render inserters from spritesheets, I sought some help to create a 3D model and spritesheet to render from.
+
+While that is underway, I improved the belts which are at the heart of every factory. Adding grouping of belts.
+
+![Belt grouping](https://i.imgur.com/Sz4Aoo0.gif)
+
+Since each belt segment is updated at constant time regardless of the number of items, it is preferred to minimize the number of segments.
