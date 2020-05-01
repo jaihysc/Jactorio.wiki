@@ -151,7 +151,7 @@ Tidied up project source files and merged resource drills with master branch. Se
 
 ## May 1
 
-With Resource Drills complete, next up on the list are inserters. However, since factory does not render inserters from spritesheets, I sought some help to create a 3D model and spritesheet to render from.
+With Resource Drills complete, next up on the list are inserters. However, since Factorio does not render inserters from spritesheets, I sought some help to create a 3D model and spritesheet to render from.
 
 While that is underway, I improved the belts which are at the heart of every factory. Adding grouping of belts.
 
