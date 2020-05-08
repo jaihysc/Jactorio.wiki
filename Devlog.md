@@ -158,3 +158,13 @@ While that is underway, I improved the belts which are at the heart of every fac
 ![Belt grouping](https://i.imgur.com/Sz4Aoo0.gif)
 
 Since each belt segment is updated at constant time regardless of the number of items, it is preferred to minimize the number of segments.
+
+## May 8
+
+Completed the grouping logic for transport lines this week. Although work still needs to be done such that drills and future entities insert at the right location on the line.
+
+A little side addition I saw the opportunity to add this week was animations. Most of the requisites were in place and I only needed to make a few modifications.
+
+![Animated entities](https://i.imgur.com/JpP1XWt.gif)
+
+It is by no means perfect right now, some animations run too fast and some frames are misaligned, but it will do for now.
