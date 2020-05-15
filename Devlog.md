@@ -171,7 +171,7 @@ It is by no means perfect right now, some animations run too fast and some frame
 
 ## May 15
 
-Completed all grouping logic for transport lines. Some bugs still remain, for example it will not recognize that the player has placed a new line ahead and remain inactive, items are misaligned sometimes and a few others. I could continue  working to perfect this, but I believe I should not spend all my times on this and work on something new for now.
+Completed all grouping logic for transport lines. Some bugs still remain, for example it will not recognize that the player has placed a new line ahead and remain inactive, items are misaligned sometimes and a few others. I could continue  working to perfect this, but I believe I should not spend all my time on this and work on something new for now.
 
 Here is the same setup from May 8 but with all the features now implemented.
 
