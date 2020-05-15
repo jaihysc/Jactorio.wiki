@@ -168,3 +168,13 @@ A little side addition I saw the opportunity to add this week was animations. Mo
 ![Animated entities](https://i.imgur.com/JpP1XWt.gif)
 
 It is by no means perfect right now, some animations run too fast and some frames are misaligned, but it will do for now.
+
+## May 15
+
+Completed all grouping logic for transport lines. Some bugs still remain, for example it will not recognize that the player has placed a new line ahead and remain inactive, items are misaligned sometimes and a few others. I could continue  working to perfect this, but I believe I should not spend all my times on this and work on something new for now.
+
+Here is the same setup from May 8 but with all the features now implemented.
+
+![Belt grouping complete](https://i.imgur.com/KexhMxE.gif)
+
+Next week will be something new and exciting, inserters!
