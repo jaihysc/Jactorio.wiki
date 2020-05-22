@@ -178,3 +178,11 @@ Here is the same setup from May 8 but with all the features now implemented.
 ![Belt grouping complete](https://i.imgur.com/KexhMxE.gif)
 
 Next week will be something new and exciting, inserters!
+
+## May 22
+
+Worked on upgrading internal data structures in preparation for inserters this week. This should make inserters far easier to implement.
+
+Measured performance gains on Windows (Intel 6700k, GTX980)
+- World draw 4ms, (-1ms)
+- Memory usage 175Mb, (-75Mb)
