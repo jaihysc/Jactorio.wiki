@@ -186,3 +186,13 @@ Worked on upgrading internal data structures in preparation for inserters this w
 Measured performance gains on Windows (Intel 6700k, GTX980)
 - World draw 4ms, (-1ms)
 - Memory usage 175Mb, (-75Mb)
+
+## May 29
+
+Implemented detection of pickup and dropoff tiles for the inserter. See below, please excuse my inserter sprite for now:
+
+![Pickup/Dropoff tiles](https://i.imgur.com/r1gUomT.png)
+
+**Blue**: Dropoff
+
+**Orange**: Pickup, **Red**: Valid region on transport segment for pickup
