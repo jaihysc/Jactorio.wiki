@@ -203,6 +203,6 @@ Added inserter logic and bugfixes.
 
 ![Inserter handling items](https://i.imgur.com/4I2Zu3J.gif)
 
-As you can see, inserters are far prettier now compared to last week, though they still require their arms tweaks to the calculation of items valid for pickup on transport segments, this is a work in progress.
+As you can see, inserters are far prettier now compared to last week, though they still require their arms and tweaks to the calculation of items valid for pickup on transport segments, this is a work in progress.
 
 For a few months now, CI on MacOS fails with a segmentation fault. I have finally decided to properly investigate the matter by implementing stacktrace on crashes. It turned out to be an invalid OpenGL call, which occurred without an valid OpenGL context.
