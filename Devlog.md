@@ -206,3 +206,11 @@ Added inserter logic and bugfixes.
 As you can see, inserters are far prettier now compared to last week, though they still require their arms and tweaks to the calculation of items valid for pickup on transport segments, this is a work in progress.
 
 For a few months now, CI on MacOS fails with a segmentation fault. I have finally decided to properly investigate the matter by implementing stacktrace on crashes. It turned out to be an invalid OpenGL call, which occurred without an valid OpenGL context.
+
+## June 12
+
+Not as much work this week and probably for the following few as I am busy with other affairs.
+
+The pickup logic of the inserters were tweaked to be more accurate when picking up from transport segments.
+
+In addition, work began on long armed inserters, those that pickup from > 1 tiles. This actually proved to be quite a considerable technical challenge since the pickup / dropoff locations are not neighboring the inserter. Thus the inserter does not receive an update event when these locations are placed or removed.
