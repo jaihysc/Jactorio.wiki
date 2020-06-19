@@ -214,3 +214,11 @@ Not as much work this week and probably for the following few as I am busy with 
 The pickup logic of the inserters were tweaked to be more accurate when picking up from transport segments.
 
 In addition, work began on long armed inserters, those that pickup from > 1 tiles. This actually proved to be quite a considerable technical challenge since the pickup / dropoff locations are not neighboring the inserter. Thus the inserter does not receive an update event when these locations are placed or removed.
+
+## June 19
+
+Corrected rendering issues surrounding entity animations this week. See the new remake of the setup from May 15 below:
+
+![May 15 setup remake](https://i.imgur.com/iCtxIL6.gif)
+
+The rendering for the inserter arms is deferred to a later date, following weeks will see bugfixes to transport segments.
