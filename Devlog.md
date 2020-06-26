@@ -222,3 +222,10 @@ Corrected rendering issues surrounding entity animations this week. See the new 
 ![May 15 setup remake](https://i.imgur.com/iCtxIL6.gif)
 
 The rendering for the inserter arms is deferred to a later date, following weeks will see bugfixes to transport segments.
+
+## June 26
+
+Fixed a variety of bugs surrounding transport segments this week, see [pr-10](https://github.com/jaihysc/Jactorio/pull/10).
+
+Next week will see the beginning for the implementation of assembly machines
+
