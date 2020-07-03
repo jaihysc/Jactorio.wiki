@@ -229,3 +229,12 @@ Fixed a variety of bugs surrounding transport segments this week, see [pr-10](ht
 
 Next week will see the beginning for the implementation of assembly machines
 
+## July 3
+
+Spent part of the week cleaning up existing code before proceeding with assembly machines. Primarily removing global variables for parameters instead.
+
+For the other half, the Gui was improved. Inventory slots can now be clicked in the margins between each slot, recipes can be searched and entity menus now display the corresponding entity's localized name.
+
+![Item slot selection](https://i.imgur.com/aQWIGZL.gif)
+
+![Recipe searching](https://i.imgur.com/C3qKade.gif)
