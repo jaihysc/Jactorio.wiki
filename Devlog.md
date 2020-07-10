@@ -238,3 +238,11 @@ For the other half, the Gui was improved. Inventory slots can now be clicked in 
 ![Item slot selection](https://i.imgur.com/aQWIGZL.gif)
 
 ![Recipe searching](https://i.imgur.com/C3qKade.gif)
+
+## July 10
+
+Finished nearly all of the gui work and logic for assembly machines, only the progress bar remains.
+
+![Assembly machine gui](https://i.imgur.com/nA7UUq6.gif)
+
+The crafting logic and inserter support should be done within the next 1 - 2 weeks.
