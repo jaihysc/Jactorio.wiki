@@ -246,3 +246,13 @@ Finished nearly all of the gui work and logic for assembly machines, only the pr
 ![Assembly machine gui](https://i.imgur.com/nA7UUq6.gif)
 
 The crafting logic and inserter support should be done within the next 1 - 2 weeks.
+
+## July 17
+
+Completed assembly machines! They will now craft the specified recipe and return the product.
+
+![Assembly machine crafting](https://i.imgur.com/wsLPAwc.gif)
+
+This can be used in conjunction with existing items to achieve increased automation.
+
+![Assembly machine automation](https://i.imgur.com/EgWXx8C.gif)
