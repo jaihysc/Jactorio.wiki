@@ -256,3 +256,11 @@ Completed assembly machines! They will now craft the specified recipe and return
 This can be used in conjunction with existing items to achieve increased automation.
 
 ![Assembly machine automation](https://i.imgur.com/EgWXx8C.gif)
+
+## July 24 | Renderer refactoring, depth buffering and optimizations
+
+The old renderer served its original purpose, rendering a single layer of tiles. However this was not enough and as requirements grew, it had small hacks applied to it. The result of such hacks was duplicated code and poor performance.
+
+A new greatly improved renderer replaces it this week, which utilizes a configurable number of threads to perform drawing in parallel. The threads utilize a z-axis added this week, allowing for unordered drawing which gave a reduction in draw calls and a millisecond reduction in frame times.
+
+Now even when compiled in Debug configuration, a steady framerate of 60 at max zoom can be achieved compared to 20 in the past.
