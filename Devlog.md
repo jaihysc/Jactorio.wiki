@@ -270,3 +270,7 @@ Now even when compiled in Debug configuration, a steady framerate of 60 at max z
 With the renderer improvements from last week, inserters can finally have arms! In addition, the inserters have also grown smarter, only picking up items it knows it can drop off.
 
 ![Inserter arms](https://i.imgur.com/67mDYeY.gif)
+
+## August 7 | Inserter improvements part 2
+
+Continuing inserter improvements from last week, inserters will only fill an assembly machine ingredient slot to 2 times the required amount. Continuing to make inserters easier to work with when handling items, they can now pick up from both lanes of a transport segment.
