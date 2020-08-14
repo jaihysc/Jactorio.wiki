@@ -274,3 +274,9 @@ With the renderer improvements from last week, inserters can finally have arms! 
 ## August 7 | Inserter improvements part 2
 
 Continuing inserter improvements from last week, inserters will only fill an assembly machine ingredient slot to 2 times the required amount. Continuing to make inserters easier to work with when handling items, they can now pick up from both lanes of a transport segment.
+
+## August 14 | Mining drill improvements
+
+The final entity to gain improvements for now, mining drills will now hold an item until it can be outputted, allowing for better compressed transport lines. To encourage the player to expand around the world, drills are no longer infinite in the resources they output and now remove resources from the world.
+
+For future weeks, work has started on one of the most important features in any game, that is saving and loading.
