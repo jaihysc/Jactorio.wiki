@@ -280,3 +280,11 @@ Continuing inserter improvements from last week, inserters will only fill an ass
 The final entity to gain improvements for now, mining drills will now hold an item until it can be outputted, allowing for better compressed transport lines. To encourage the player to expand around the world, drills are no longer infinite in the resources they output and now remove resources from the world.
 
 For future weeks, work has started on one of the most important features in any game, that is saving and loading.
+
+## August 21 | Partial world serialization
+
+As of right now, the entire auto-generated world and be serialized. Support for entity data is ongoing and currently there is support for resource and container entities.
+
+![Reloading world with resource and container entity](https://i.imgur.com/S2m9aOL.gif)
+
+As it turns out, serializing was a far from trivial task, since the serialization library Cereal does not handle raw pointers. In response, post deserialization work must be done to repoint all the pointers.
