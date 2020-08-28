@@ -288,3 +288,9 @@ As of right now, the entire auto-generated world and be serialized. Support for 
 ![Reloading world with resource and container entity](https://i.imgur.com/S2m9aOL.gif)
 
 As it turns out, serializing was a far from trivial task, since the serialization library Cereal does not handle raw pointers. In response, post deserialization work must be done to repoint all the pointers.
+
+## August 28 | Complete world serialization
+
+All prototypes and their respective data can be serialized alongside records of chunks requiring logic updates.
+
+Player data still requires serialization support and bugs still persist during the deserialization process.
