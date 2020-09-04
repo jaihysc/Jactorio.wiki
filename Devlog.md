@@ -294,3 +294,9 @@ As it turns out, serializing was a far from trivial task, since the serializatio
 All prototypes and their respective data can be serialized alongside records of chunks requiring logic updates.
 
 Player data still requires serialization support and bugs still persist during the deserialization process.
+
+## September 4 | Game serialization complete
+
+The entirety of the game state can now be stored and reloaded from disk.
+
+![Saving and loading](https://i.imgur.com/P01MpWo.gif)
