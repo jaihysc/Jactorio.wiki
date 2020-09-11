@@ -300,3 +300,9 @@ Player data still requires serialization support and bugs still persist during t
 The entirety of the game state can now be stored and reloaded from disk.
 
 ![Saving and loading](https://i.imgur.com/P01MpWo.gif)
+
+## September 11 | Gui cleanup
+
+Jactorio is now 1 year old!
+
+In preparation for two new GUIs: main menu and hotbar, the current gui code was cleaned up. The progress involved removing magic numbers, splitting long calculations, extracting duplicate code and fixing the alignment of some widgets.
