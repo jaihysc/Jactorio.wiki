@@ -306,3 +306,12 @@ The entirety of the game state can now be stored and reloaded from disk.
 Jactorio is now 1 year old!
 
 In preparation for two new GUIs: main menu and hotbar, the current gui code was cleaned up. The progress involved removing magic numbers, splitting long calculations, extracting duplicate code and fixing the alignment of some widgets.
+
+
+## September 14 | Main menu
+
+Added a main menu to allow world properties can be changed, currently only world seed.
+
+Loading from save file is still in the works.
+
+![Main menu](https://i.imgur.com/tkTpmsr.png)
