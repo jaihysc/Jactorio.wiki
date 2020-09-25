@@ -307,7 +307,6 @@ Jactorio is now 1 year old!
 
 In preparation for two new GUIs: main menu and hotbar, the current gui code was cleaned up. The progress involved removing magic numbers, splitting long calculations, extracting duplicate code and fixing the alignment of some widgets.
 
-
 ## September 18 | Main menu
 
 Added a main menu to allow world properties can be changed, currently only world seed.
@@ -315,3 +314,9 @@ Added a main menu to allow world properties can be changed, currently only world
 Loading from save file is still in the works.
 
 ![Main menu](https://i.imgur.com/tkTpmsr.png)
+
+## September 25 | Start menu and main menu
+
+The main menu is now accessible from the start and in-game. In addition, loading and saving from disk is now also complete.
+
+![Save and load](https://i.imgur.com/z3BJMrc.gif)
