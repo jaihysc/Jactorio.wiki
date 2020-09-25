@@ -315,7 +315,7 @@ Loading from save file is still in the works.
 
 ![Main menu](https://i.imgur.com/tkTpmsr.png)
 
-## September 25 | Start menu and main menu
+## September 25 | Functional start menu and main menu
 
 The main menu is now accessible from the start and in-game. In addition, loading and saving from disk is now also complete.
 
