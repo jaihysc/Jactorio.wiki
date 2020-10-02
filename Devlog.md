@@ -320,3 +320,7 @@ Loading from save file is still in the works.
 The main menu is now accessible from the start and in-game. In addition, loading and saving from disk is now also complete.
 
 ![Save and load](https://i.imgur.com/z3BJMrc.gif)
+
+## October 2 | Complete start and main menu
+
+Some bugfixes regarding the menus this week, there are now complete.
