@@ -323,4 +323,4 @@ The main menu is now accessible from the start and in-game. In addition, loading
 
 ## October 2 | Complete start and main menu
 
-Some bugfixes regarding the menus this week, there are now complete.
+Some bugfixes regarding the menus this week, they are now complete.
