@@ -324,3 +324,7 @@ The main menu is now accessible from the start and in-game. In addition, loading
 ## October 2 | Complete start and main menu
 
 Some bugfixes regarding the menus this week, they are now complete.
+
+## October 9 | Reorganizing file structure
+
+These was some confusion over what belonged in the namespace `data`. It is now defined as symbols which perform "External data handling". As such, prototypes were moved to a separate new namespace called `proto`.
