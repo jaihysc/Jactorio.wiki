@@ -328,3 +328,15 @@ Some bugfixes regarding the menus this week, they are now complete.
 ## October 9 | Reorganizing file structure
 
 These was some confusion over what belonged in the namespace `data`. It is now defined as symbols which perform "External data handling". As such, prototypes were moved to a separate new namespace called `proto`.
+
+## October 16 | New namespaces
+
+Continuing from last week with namespace changes, here are the new namespaces:
+
+- core: Generic functions, templates, algorithms
+- data: External data handling
+- proto: Prototypes
+- game: Runtime, in-memory logic
+- gui: GUI menus
+- net: (future) Networking
+- render: Rendering
