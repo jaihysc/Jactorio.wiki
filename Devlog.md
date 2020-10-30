@@ -344,3 +344,7 @@ Continuing from last week with namespace changes, here are the new namespaces:
 ## October 23
 
 No work was performed this week.
+
+## October 30
+
+Some minor changes regarding file structure and file names
