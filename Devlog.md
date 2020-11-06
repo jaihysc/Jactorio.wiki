@@ -348,3 +348,9 @@ No work was performed this week.
 ## October 30
 
 Some minor changes regarding file structure and file names
+
+## October 23
+
+Happy Halloween!
+
+No work was performed this week. But wait! I will return soon when I am free.
