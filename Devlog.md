@@ -349,7 +349,7 @@ No work was performed this week.
 
 Some minor changes regarding file structure and file names
 
-## October 23
+## November 6
 
 Happy Halloween!
 
