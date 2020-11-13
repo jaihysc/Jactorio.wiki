@@ -354,3 +354,11 @@ Some minor changes regarding file structure and file names
 Happy Halloween!
 
 No work was performed this week. But wait! I will return soon when I am free.
+
+## November 13 | Done restructuring files
+
+Merged work from previous weeks into the main branch.
+
+Files are now consistent with each other in when accessing namespaces, as the introduction of `using namespace jactorio;` to shorten declarations was only introduced partway.
+
+Next few weeks will be on adding configurable keybinds to finish off work on the main menu.
