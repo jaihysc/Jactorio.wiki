@@ -362,3 +362,11 @@ Merged work from previous weeks into the main branch.
 Files are now consistent with each other in when accessing namespaces, as the introduction of `using namespace jactorio;` to shorten declarations was only introduced partway.
 
 Next few weeks will be on adding configurable keybinds to finish off work on the main menu.
+
+## November 20 | Keybind configurator
+
+The GUI for changing key bindings is nearly complete, see below:
+
+![Keybind configuration menu](https://i.imgur.com/9zc0Lww.gif)
+
+It still needs additional work to display modifier keys and localization for the key actions; all of which *should* be done next week.
