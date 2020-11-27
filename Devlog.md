@@ -370,3 +370,7 @@ The GUI for changing key bindings is nearly complete, see below:
 ![Keybind configuration menu](https://i.imgur.com/9zc0Lww.gif)
 
 It still needs additional work to display modifier keys and localization for the key actions; all of which *should* be done next week.
+
+## November 27 | Finished configurable keybinds
+
+Keys can be bound with modifiers, key actions are localized, custom keybinds now get saved to file and are loaded on game start.
