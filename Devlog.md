@@ -374,3 +374,7 @@ It still needs additional work to display modifier keys and localization for the
 ## November 27 | Finished configurable keybinds
 
 Keys can be bound with modifiers, key actions are localized, custom keybinds now get saved to file and are loaded on game start.
+
+## December 4 | Begin work on adding splitters
+
+To avoid duplicate code, splitters will use the same connection logic as transport belts. Thus, work begun on extracting conveyor connection logic to be reusable for splitters.
