@@ -378,3 +378,7 @@ Keys can be bound with modifiers, key actions are localized, custom keybinds now
 ## December 4 | Begin work on adding splitters
 
 To avoid duplicate code, splitters will use the same connection logic as transport belts. Thus, work begun on extracting conveyor connection logic to be reusable for splitters.
+
+## December 11 | Extract conveyor logic continued
+
+Finished extracting logic for connecting conveyors, now on logic for disconnecting conveyors.
