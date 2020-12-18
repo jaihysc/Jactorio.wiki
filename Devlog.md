@@ -382,3 +382,8 @@ To avoid duplicate code, splitters will use the same connection logic as transpo
 ## December 11 | Extract conveyor logic continued
 
 Finished extracting logic for connecting conveyors, now on logic for disconnecting conveyors.
+
+## December 18 | Extract conveyor logic continued... 2
+
+Since the logic for disconnecting conveyors must ungroup conveyors, I had to extract the logic for grouping conveyors first.
+Not all that complicated, I put in a bit of work here and there when I have the time.
