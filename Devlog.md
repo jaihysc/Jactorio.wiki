@@ -387,3 +387,7 @@ Finished extracting logic for connecting conveyors, now on logic for disconnecti
 
 Since the logic for disconnecting conveyors must ungroup conveyors, I had to extract the logic for grouping conveyors first.
 Not all that complicated, I put in a bit of work here and there when I have the time.
+
+## December 25 | Done extracting conveyor placement logic
+
+Finally extracted and cleaned up the mess that was conveyor placement logic, now just a few function calls instead of a thousand line file full of odd templates and functions with no clear purpose.
