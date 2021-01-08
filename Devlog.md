@@ -14,3 +14,18 @@ While there was support for rotation of world objects previously, it only rotate
 Here is a preview of rotating the dimensions of a object:
 
 ![Rotating objects](https://i.imgur.com/CtHtX46.gif)
+
+## January 8 | Storing orientations in tiles
+## ## 
+While last week allowed orientations to be rotated in the build preview, orientations are not remembered when built on tiles.
+Thus, after several failed attempts at trying to implement storage for orientation on tiles... I still have not yet succeeded.
+
+To share my pain (For multi-tile placements):
+
+**Store orientation in the top left tile**: When the tiles are deserialized, the top left tile is unknown. However, to locate the top left tile, it needs its orientation which is on the top left tile!
+
+**Store orientation in the top left tile, when serializing store orientation for every tile**: Plausible, need to do some trickery with unions to store orientation into an unused member. Then a method must exist which must be called first to locate the top left tile and clear the memory in the union.
+
+**Store orientation in the top left tile, other tiles store x, y distance to top left**: The memory usage remains unchanged as 2x 1 byte values is less than a single pointer at 8 bytes.
+
+**Store orientation in every tile**: This appears plausible, some checks must be in place to ensure each tile's orientation match other tiles in the same multi-tile placement.
