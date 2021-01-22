@@ -35,3 +35,7 @@ To share my pain (For multi-tile placements):
 World objects can now be placed with rotations.
 
 ![Placing rotated objects](https://i.imgur.com/M898xTK.gif)
+
+## January 22 | Splitter build/remove
+
+Added the logic for building and removing splitters, which uses the same logic as building/removing conveyors.
