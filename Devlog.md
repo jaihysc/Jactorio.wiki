@@ -39,3 +39,9 @@ World objects can now be placed with rotations.
 ## January 22 | Splitter build/remove
 
 Added the logic for building and removing splitters, which uses the same logic as building/removing conveyors.
+
+## January 29 | Done with splitters for now
+
+I never got to completing the logic for splitters, they currently can be placed and rotated, but do nothing.
+
+I thought I will merge the branch for splitters since it has gotten quite far ahead, and work on something else for now. The logic for splitters will be added sometime later in the future.
