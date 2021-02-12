@@ -49,3 +49,9 @@ I thought I will merge the branch for splitters since it has gotten quite far ah
 ## February 5
 
 No significant work done.
+
+## February 12 | Moving functions into classes
+
+Some parts of the program was designed based on object-oriented programming, while others procedural - with various functions for operating on data structures.
+
+Moving these functions into classes as methods has the benefit of reducing parameters and allowing shorter names while avoiding name conflicts.
