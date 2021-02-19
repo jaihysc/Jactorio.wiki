@@ -55,3 +55,7 @@ No significant work done.
 Some parts of the program was designed based on object-oriented programming, while others procedural - with various functions for operating on data structures.
 
 Moving these functions into classes as methods has the benefit of reducing parameters and allowing shorter names while avoiding name conflicts.
+
+## February 19 | Refactor data structures
+
+Continued from last week moving functions. In addition, changed data structures to be easier to work with. For example to access a tile is now `GetTile({x, y}, layer)` instead of `GetTile(x, y)->GetLayer(layer)`.
