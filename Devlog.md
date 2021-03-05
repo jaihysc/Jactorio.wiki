@@ -63,3 +63,7 @@ Continued from last week moving functions. In addition, changed data structures 
 ## February 26 | General code quality improvements
 
 Looking through the thousands of lines changed and making small improvements. For example adding const, removing methods with similar purposes, and reworking algorithms - now that I take a second look at it, is confusing or has simpler methods for producing the same result.
+
+## March 5 | General code quality improvements 2
+
+Continued from last week, primarily on the inventory logic.
