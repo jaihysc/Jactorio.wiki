@@ -67,3 +67,7 @@ Looking through the thousands of lines changed and making small improvements. Fo
 ## March 5 | General code quality improvements 2
 
 Continued from last week, primarily on the inventory logic.
+
+## March 12 | Setting up automated releases
+
+Wanted to try out some other features offered by CI services. The goal is to automatically post the compiled Jactorio executable as a release on Github when the master branch is updated.
