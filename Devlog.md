@@ -71,3 +71,37 @@ Continued from last week, primarily on the inventory logic.
 ## March 12 | Setting up automated releases
 
 Wanted to try out some other features offered by CI services. The goal is to automatically post the compiled Jactorio executable as a release on Github when the master branch is updated.
+
+## March 19 | Attempting optimizations by assessing generated assembly
+
+I was wondering what the program would appear disassembled, thus I got Ghidra and peaked at Jactorio. In the main function the following stood out to me:
+
+![Jactorio log macro disassembled](https://i.imgur.com/1495fdh.png)
+
+There is a bunch of manipulation with strings before logging! It is easy to figure out why by looking at the source code:
+
+![Jactorio log macro source code](https://i.imgur.com/ddgaCpI.png)
+
+Thus the solution is to have CMake define a macro instead for filename instead of figuring it out at runtime. 
+
+With that fixed, looking at the disassembled main function again:
+
+![Jactorio log macro without string manipulation disassembled](https://i.imgur.com/CtFd848.png)
+
+Noticing that the string constants are gone, peak inside the template `MakeLogMessage` to find it:
+
+![Jactorio MakeLogMessage template disassembled](https://i.imgur.com/muun9pl.png)
+
+There are the string constants, but what is all this it does before calling `LogMessage` - appears to be constructing a `std::string` by copying the c string.
+
+Taking a look at `LogMessage` signature, it is clear it is because of the constructor and destructor for `std::string`:
+
+![Jactorio LogMessage signature](https://i.imgur.com/LwS68bh.png)
+
+A simple fix by changing the signature to take `const char*` instead:
+
+![Jactorio MakeLogMessage template without std::string disassembled](https://i.imgur.com/vKUm6BC.png)
+
+The logger is now optimized! ... maybe.
+
+I realized this technique could be applied practically on actually performance critical portions of Jactorio - perhaps in the future.
