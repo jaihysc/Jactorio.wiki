@@ -105,3 +105,7 @@ A simple fix by changing the signature to take `const char*` instead:
 The logger is now optimized! ... maybe.
 
 I realized this technique could be applied practically on actually performance critical portions of Jactorio - perhaps in the future.
+
+## March 26 | Fix inserter not detecting built/removed multi-tiles
+
+Was because the event when multi-tiles were built/removed were only raised for the top left tile, not the entirety of the multi-tile.
