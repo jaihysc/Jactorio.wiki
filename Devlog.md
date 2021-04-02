@@ -109,3 +109,14 @@ I realized this technique could be applied practically on actually performance c
 ## March 26 | Fix inserter not detecting built/removed multi-tiles
 
 Was because the event when multi-tiles were built/removed were only raised for the top left tile, not the entirety of the multi-tile.
+
+## April 2 | Improved localization support
+
+- All in-game text can be changed via `.cfg` files.
+- Added configurable fonts (To use fonts with support for certain languages)
+
+To show you the power of ~~flex tape~~ the new localization system: I translated the game into a variety of other languages.
+
+![Localized main menu](https://i.imgur.com/1Z1maAt.gif)
+
+Some glyphs cannot be rendered with the current font, which is fine as the font can be changed.
