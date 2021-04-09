@@ -120,3 +120,11 @@ To show you the power of ~~flex tape~~ the new localization system: I translated
 ![Localized main menu](https://i.imgur.com/1Z1maAt.gif)
 
 Some glyphs cannot be rendered with the current font, which is fine as the font can be changed.
+
+## April 9 | Language selection menu
+
+Last week I added the ability to localize the text, but there was no way to choose another language!
+
+Thus, I added a menu to select the language.
+
+![Language selection menu](https://i.imgur.com/gCdSGXN.png)
