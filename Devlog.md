@@ -128,3 +128,9 @@ Last week I added the ability to localize the text, but there was no way to choo
 Thus, I added a menu to select the language.
 
 ![Language selection menu](https://i.imgur.com/gCdSGXN.png)
+
+## April 16 | Removing pickup time
+
+I have been playing Factorio and Satisfactory recently, and I feel restrained by the pickup time - forcing me to wait for everything to be picked up so I could try new arrangements. 
+
+Thus, I got rid of pickup time! Instantly pickup forever (excluding resources).
