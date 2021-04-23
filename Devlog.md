@@ -134,3 +134,7 @@ Thus, I added a menu to select the language.
 I have been playing Factorio and Satisfactory recently, and I feel restrained by the pickup time - forcing me to wait for everything to be picked up so I could try new arrangements. 
 
 Thus, I got rid of pickup time! Instantly pickup forever (excluding resources).
+
+## April 23 | Simplified cursor rendering
+
+It is now the renderer's responsibility to render the cursor. Prior, the cursor would be saved as an overlay, then rendered, which is unnecessary since the cursor must be redrawn every frame.
