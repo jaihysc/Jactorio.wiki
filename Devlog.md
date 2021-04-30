@@ -138,3 +138,23 @@ Thus, I got rid of pickup time! Instantly pickup forever (excluding resources).
 ## April 23 | Simplified cursor rendering
 
 It is now the renderer's responsibility to render the cursor. Prior, the cursor would be saved as an overlay, then rendered, which is unnecessary since the cursor must be redrawn every frame.
+
+## April 30 | Optimizing renderer Part 1
+
+I want to render at the furthest zoom level, where 1 pixel = 1 tile. However currently this gives me an unplayable 20fps.
+
+![Draw calls original](https://i.imgur.com/bVcasE7.png)
+
+A quick look at the draw calls shows lots of room for improvement. The threads can draw one after another as they finish instead of all at once, wait, all at once.
+
+![Draw calls spread out](https://imgur.com/RicU1fi.png)
+
+I am still over the 16ms limit for 60fps, so it is time to start simpler. I first ensure it can achieve 60fps when only iterating the tiles that must be rendered.
+
+![Draw calls no buffer write, no UV preparation](https://imgur.com/FWNA15T.png)
+
+Doing nothing but iterating over the tiles, I am still over 16ms!
+
+I forcibly inlined functions that is often called when rendering, this gave me a noticeable improvement (Iterating only) from `1.1ms` per row of chunks to `0.3ms`.
+
+Though the frame time appears unaffected, next step is to reduce the draw calls.
