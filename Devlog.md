@@ -158,3 +158,39 @@ Doing nothing but iterating over the tiles, I am still over 16ms!
 I forcibly inlined functions that is often called when rendering, this gave me a noticeable improvement (Iterating only) from `1.1ms` per row of chunks to `0.3ms`.
 
 Though the frame time appears unaffected, next step is to reduce the draw calls.
+
+## May 7 | Optimizing renderer Part 2
+
+Reducing draw calls was a failure - there is no easy way to get threads to get into one buffer, that is because the offsets to start writing from are unknown since the number of tiles is not fixed per row.
+
+Instead, I reduce the amount of data that must be transferred to the GPU per frame.
+
+Here is the old format for data per tile to render:
+```
+x1, y1, z1 Top left
+x2, y2, z3 Top right
+x3, y2, z3 Bottom right
+x4, y4, z4 Bottom left
+
+u1, v1 Top left
+u2, v2 Bottom right
+```
+
+A lot of the data is redundant, since tile width is constant, this work can be given to the GPU to expand a single point into four. Since the texture coordinates (uv) are constant, the GPU can look this up from a table.
+```
+Position               Tex coord index
+x,     y,      z,      w
+```
+
+I note that the Factorio team [mentioned problems with this using the geometry shader](https://www.factorio.com/blog/post/fff-251). Therefore I used the tessellation shader to implement expanding one point to four.
+
+Measured times:
+```
+                  Before      With tessellation
+Draw row chunks:  
+ - Iterate only   0.3ms       0.5-0.7ms
+ - Draw           3.3ms       0.9-1.3ms
+World draw:       31ms        13-17ms
+```
+
+Hurray! Now we are *sometimes* capable of obtaining 60 FPS.
