@@ -194,3 +194,35 @@ World draw:       31ms        13-17ms
 ```
 
 Hurray! Now we are *sometimes* capable of obtaining 60 FPS.
+
+## May 14 | Optimizing renderer Part 3
+
+I tried playing at the furthest zoom level on my laptop, and I was disappointed by a measly 15fps. It is time to employ more optimizations.
+
+Checking cache locality with Cachegrind:
+```
+1 is first level cache
+LL is last level cache
+
+Instruction
+I   refs:      53,088,579,111
+I1  misses:        28,444,572
+LLi misses:        16,042,348
+I1  miss rate:           0.05%
+LLi miss rate:           0.03%
+
+Data
+D   refs:      21,883,851,440  (13,079,217,548 rd   + 8,804,633,892 wr)
+D1  misses:     2,705,049,428  ( 2,304,132,526 rd   +   400,916,902 wr)
+LLd misses:     2,668,098,643  ( 2,272,427,810 rd   +   395,670,833 wr)
+D1  miss rate:           12.4% (          17.6%     +           4.6%  )
+LLd miss rate:           12.2% (          17.4%     +           4.5%  )
+
+LL refs:        2,733,494,000  ( 2,332,577,098 rd   +   400,916,902 wr)
+LL misses:      2,684,140,991  ( 2,288,470,158 rd   +   395,670,833 wr)
+LL miss rate:             3.6% (           3.5%     +           4.5%  )
+```
+
+~96% of missed reads and writes are caused by rendering chunks.
+
+The high miss rate of reading I suspect is caused by how the chunks are arranged in memory. For writing, writing to the GPU buffers concurrently - time to try out alternative data structures for storing chunks.
