@@ -226,3 +226,28 @@ LL miss rate:             3.6% (           3.5%     +           4.5%  )
 ~96% of missed reads and writes are caused by rendering chunks.
 
 The high miss rate of reading I suspect is caused by how the chunks are arranged in memory. For writing, writing to the GPU buffers concurrently - time to try out alternative data structures for storing chunks.
+
+## May 21 | Optimizing renderer Part 4
+
+When rendering, tex coord ids are stored in a contiguous container per chunk. Which significantly decreased the miss rate when reading.
+
+```
+1 is first level cache
+LL is last level cache
+
+I   refs:      221,694,959,021
+I1  misses:         89,142,501
+LLi misses:         13,371,107
+I1  miss rate:            0.04%
+LLi miss rate:            0.01%
+
+D   refs:       58,274,649,993  (35,562,471,912 rd   + 22,712,178,081 wr)
+D1  misses:      1,970,330,175  (   896,179,100 rd   +  1,074,151,075 wr)
+LLd misses:      1,831,481,579  (   814,456,429 rd   +  1,017,025,150 wr)
+D1  miss rate:             3.4% (           2.5%     +            4.7%  )
+LLd miss rate:             3.1% (           2.3%     +            4.5%  )
+
+LL refs:         2,059,472,676  (   985,321,601 rd   +  1,074,151,075 wr)
+LL misses:       1,844,852,686  (   827,827,536 rd   +  1,017,025,150 wr)
+LL miss rate:              0.7% (           0.3%     +            4.5%  )
+```
