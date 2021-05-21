@@ -229,7 +229,7 @@ The high miss rate of reading I suspect is caused by how the chunks are arranged
 
 ## May 21 | Optimizing renderer Part 4
 
-When rendering, tex coord ids are stored in a contiguous container per chunk. Which significantly decreased the miss rate when reading.
+When rendering, tex coord ids are stored in a contiguous container per chunk. Which significantly decreased the miss rate when reading - on my laptop decreasing frame time by ~16ms, yielding 5 extra fps for 20fps.
 
 ```
 1 is first level cache
