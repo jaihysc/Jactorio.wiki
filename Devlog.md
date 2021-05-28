@@ -251,3 +251,9 @@ LL refs:         2,059,472,676  (   985,321,601 rd   +  1,074,151,075 wr)
 LL misses:       1,844,852,686  (   827,827,536 rd   +  1,017,025,150 wr)
 LL miss rate:              0.7% (           0.3%     +            4.5%  )
 ```
+
+## May 28 | New cache friendly container for chunks
+
+As part of my efforts to increase cache locality, I plan on replacing the `std::unordered_map` that holds the game chunks with a contiguous one. Since chunks in one axis can grow in both directions (as the player moves left and right), I required a `std::vector` that can be push at the front and back. 
+
+Thus, I wrote a custom container which is contiguous with front, back insertion and deletion. I could have easily downloaded this container online, but I wanted to experience writing iterators and generic containers for the first time.
