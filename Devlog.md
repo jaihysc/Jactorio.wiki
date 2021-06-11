@@ -261,3 +261,7 @@ Thus, I wrote a custom container which is contiguous with front, back insertion 
 ## June 4
 
 No significant work done.
+
+## June 11
+
+No significant work done.
