@@ -265,3 +265,11 @@ No significant work done.
 ## June 11
 
 No significant work done.
+
+## June 18 | Optimizing renderer Part 5
+
+The new storage for texture coordinates is complete, it no longer has to fetch each chunk when preparing them. However, this gave no noticeable rendering improvements.
+
+Still renders at 7-12ms on my desktop and 37-39ms on my laptop.
+
+I have a suspicion that the issue now is memory transfer - perhaps SIMD will save the day, or using half precision floats.
