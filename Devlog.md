@@ -273,3 +273,17 @@ The new storage for texture coordinates is complete, it no longer has to fetch e
 Still renders at 7-12ms on my desktop and 37-39ms on my laptop.
 
 I have a suspicion that the issue now is memory transfer - perhaps SIMD will save the day, or using half precision floats.
+
+## June 25 | Optimizing renderer Part 6
+
+Applied several more optimizations, in order:
+- Switch to uint16: 2ms reduction (6-9ms)
+- Remove check for sufficient capacity when pushing data to buffers: 2ms reduction (4ms)
+- Perform checks to avoid rendering non visible tiles: Small reduction
+- Unroll inner loop for rendering layers: ~0.5ms reduction (3-4ms)
+
+I realized I am not going to reach my < 16ms goal on my laptop with just small optimizations, currently still at 33-34ms. In the future I could write a separate renderer which only outputs solid colors to bring the frame time further down - but for now I am content.
+
+It is time to reintroduce the rendering features that were lost in the optimization process.
+
+![Rendering the same tile on furthest zoom](https://i.imgur.com/v1IY3Uk.png)
