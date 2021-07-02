@@ -287,3 +287,9 @@ I realized I am not going to reach my < 16ms goal on my laptop with just small o
 It is time to reintroduce the rendering features that were lost in the optimization process.
 
 ![Rendering the same tile on furthest zoom](https://i.imgur.com/v1IY3Uk.png)
+
+## July 2
+
+The world can be rendered again! Some issues with calculating the tile the mouse is hovered over remains.
+
+![Rendering world](https://i.imgur.com/eXx374G.png)
