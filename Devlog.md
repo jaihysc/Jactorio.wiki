@@ -293,3 +293,11 @@ It is time to reintroduce the rendering features that were lost in the optimizat
 The world can be rendered again! Some issues with calculating the tile the mouse is hovered over remains.
 
 ![Rendering world](https://i.imgur.com/eXx374G.png)
+
+## July 9 | Rendering multi-tiles and rotations
+
+Rendering multi-tiles and rotations is back, now simpler than ever. The renderer no longer has various virtual calls it must perform or requires data which must be stored per entity.
+
+A single virtual call exists when placing the entity to determine its tex coord id, the id is stored and instructs the renderer to fetch and renderer the appropriate texture.
+
+![Rendering multi-tiles and rotations](https://i.imgur.com/7CRrV6L.png)
