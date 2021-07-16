@@ -301,3 +301,11 @@ Rendering multi-tiles and rotations is back, now simpler than ever. The renderer
 A single virtual call exists when placing the entity to determine its tex coord id, the id is stored and instructs the renderer to fetch and renderer the appropriate texture.
 
 ![Rendering multi-tiles and rotations](https://i.imgur.com/7CRrV6L.png)
+
+## July 16 | Animations and non-tile rendering
+
+![Rendering animations and non-tiles](https://i.imgur.com/REaGZ1A.gif)
+
+Animations are back, though right now there is no method of stopping them, they always play.
+
+In order to render objects other than tiles, a separate renderer is needed - accomplished by taking the renderer for the gui, and having it render objects in world as well. The combination of two renderers is not the cleanest as they were designed to be single standing, but it is acceptable.
