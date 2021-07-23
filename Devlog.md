@@ -309,3 +309,9 @@ A single virtual call exists when placing the entity to determine its tex coord 
 Animations are back, though right now there is no method of stopping them, they always play.
 
 In order to render objects other than tiles, a separate renderer is needed - accomplished by taking the renderer for the gui, and having it render objects in world as well. The combination of two renderers is not the cleanest as they were designed to be single standing, but it is acceptable.
+
+## July 23 | Finalizing renderer improvements
+
+New rendering improvements are almost complete, final checks left and I can move on to working on something else.
+
+Switched to Freetype for the fonts, which makes text look slightly sharper.
