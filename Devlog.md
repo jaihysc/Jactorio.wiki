@@ -36,6 +36,8 @@ World objects can now be placed with rotations.
 
 ![Placing rotated objects](https://i.imgur.com/M898xTK.gif)
 
+https://i.imgur.com/M898xTK.gif
+
 ## January 22 | Splitter build/remove
 
 Added the logic for building and removing splitters, which uses the same logic as building/removing conveyors.
@@ -118,6 +120,8 @@ Was because the event when multi-tiles were built/removed were only raised for t
 To show you the power of ~~flex tape~~ the new localization system: I translated the game into a variety of other languages.
 
 ![Localized main menu](https://i.imgur.com/1Z1maAt.gif)
+
+https://i.imgur.com/1Z1maAt.gif
 
 Some glyphs cannot be rendered with the current font, which is fine as the font can be changed.
 
@@ -306,6 +310,8 @@ A single virtual call exists when placing the entity to determine its tex coord 
 
 ![Rendering animations and non-tiles](https://i.imgur.com/REaGZ1A.gif)
 
+https://i.imgur.com/REaGZ1A.gif
+
 Animations are back, though right now there is no method of stopping them, they always play.
 
 In order to render objects other than tiles, a separate renderer is needed - accomplished by taking the renderer for the gui, and having it render objects in world as well. The combination of two renderers is not the cleanest as they were designed to be single standing, but it is acceptable.
@@ -315,3 +321,13 @@ In order to render objects other than tiles, a separate renderer is needed - acc
 New rendering improvements are almost complete, final checks left and I can move on to working on something else.
 
 Switched to Freetype for the fonts, which makes text look slightly sharper.
+
+## July 30 | Splitters
+
+![Splitter balancing lanes](https://i.imgur.com/qOgToQJ.gif)
+
+https://i.imgur.com/qOgToQJ.gif
+
+They are finally here! It has been a long time adding the components required for splitters to exist. (Rotatable entities, rendering)
+
+The dual lane balancing behavior only works for fully compressed belts at the moment.
