@@ -4,6 +4,9 @@ Weekly updates of the process on Jactorio
 
 I recommend viewing the page in an external viewer as Github does not show the animated images - [markdown](https://github.com/jaihysc/Jactorio/wiki/Devlog-2019.md)
 
+* [2020](https://github.com/jaihysc/Jactorio/wiki/Devlog-2020)
+* [2021](https://github.com/jaihysc/Jactorio/wiki/Devlog-2021)
+
 ## September 2019
 
 ### September 6, 2019
