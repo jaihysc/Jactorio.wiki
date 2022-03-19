@@ -5,8 +5,6 @@ Weekly updates of the process on Jactorio
 * [2019](https://github.com/jaihysc/Jactorio/wiki/Devlog-2019)
 * [2021](https://github.com/jaihysc/Jactorio/wiki/Devlog-2021)
 
-I recommend viewing the page in an external viewer as Github does not show the animated images - [markdown](https://raw.githubusercontent.com/wiki/jaihysc/Jactorio/Devlog-2020.md)
-
 ## January 3
 
 I spent the majority of this week cleaning up the Python API in preparation for entities. The main issue was the need to add every Prototype constructed to data_raw. This resulted in the need for large amounts of code to add some of the more derived Prototypes, consider the 2 functions below for adding a Tile:
