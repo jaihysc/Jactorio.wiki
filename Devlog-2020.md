@@ -25,6 +25,8 @@ This week's work was on the placement and pickup of entities. The placement logi
 
 ![Entity placement](https://i.imgur.com/P2eYrYV.gif)
 
+https://i.imgur.com/P2eYrYV.gif
+
 There are still a few little tweaks I will add in the future, such as giving transparency to the preview entity and having one large selection cursor for multi-tile entities instead of many small ones.
 
 ## January 17
@@ -41,6 +43,8 @@ Added the fundamental inventory crafting mechanisms and gui features this week, 
 
 ![Crafting](https://i.imgur.com/lgJntOg.gif)
 
+https://i.imgur.com/lgJntOg.gif
+
 It supports recursively crafting any ingredients needed for the final product. There is still the need to implement a queue next week so the crafting times are not instant. When an items is hovered, it will show the raw materials needed, craftable ingredients and missing ingredients.
 
 ## January 31
@@ -49,17 +53,23 @@ The crafting queue unfinished from last week was implemented this week. In addit
 
 ![Resource extraction and crafting queue](https://i.imgur.com/1p5vKaI.gif)
 
+https://i.imgur.com/1p5vKaI.gif
+
 ## February 7
 
 The core functionality of the player and its inventories has now been implemented using last week's addition of tiles holding unique data, which allowed for containers to be implemented. In further weeks, tiles holding unique data will be built upon to allow items to exist as entities in the world and later on belts.
 
 ![Container inventory](https://i.imgur.com/EmQY5eL.gif)
 
+https://i.imgur.com/EmQY5eL.gif
+
 ## February 14
 
 Introduced early belt logic:
 
 ![Belt logic](https://i.imgur.com/50P3HV0.gif)
+
+https://i.imgur.com/50P3HV0.gif
 
 My implementation was inspired by the various FFF posts by the Factorio team, notably: [FFF-82](https://factorio.com/blog/post/fff-82), [FFF-176](https://factorio.com/blog/post/fff-176)
 
@@ -77,6 +87,8 @@ Completed the movement of items using transport line update locations, they can 
 
 ![Circular transport line](https://i.imgur.com/YVhXDds.gif)
 
+https://i.imgur.com/YVhXDds.gif
+
 However, this is highly inefficient as each item must be iterated through and checked for updates. Thus, work began on grouping transport lines into "segments". See [FFF-176](https://factorio.com/blog/post/fff-176) for more details.
 
 ## February 28
@@ -84,6 +96,8 @@ However, this is highly inefficient as each item must be iterated through and ch
 Through this week's work, the transport lines are now grouped by segments moving in one direction. In addition to the far superior performance in terms of logic updates, this has allowed for additional features to be implemented: 
 
 ![Item collisions](https://i.imgur.com/A1hZOAB.gif)
+
+https://i.imgur.com/A1hZOAB.gif
 
 Items now have "collision", where they will maintain a set gap from the previous item. By not storing the item's positions as world coordinates, when rendering, the positions of these items can be freely interpolated, allowing for animations or curved corners which are purely aesthetic.
 
@@ -93,13 +107,19 @@ Fixed various bugs surrounding transport lines this week, mainly the issue of fl
 
 ![Floating point inaccuracies](https://i.imgur.com/yOaZHuJ.gif)
 
+https://i.imgur.com/yOaZHuJ.gif
+
 To fix this, they have been replaced with a fixed precision decimal data type. Allowing for the introduction of stopping when the target transport line has stopped.
 
 ![Transport line stopping](https://i.imgur.com/Z2VGeQi.gif)
 
+https://i.imgur.com/Z2VGeQi.gif
+
 Transport lines also now support higher speeds and invisible items (for underground belts).
 
 ![Transport line with invisible segment](https://i.imgur.com/h99iSs9.gif)
+
+https://i.imgur.com/h99iSs9.gif
 
 ## March 13
 
@@ -107,7 +127,9 @@ Added the ability for transport lines to feed onto a single side of a target tra
 
 ![Transport lines feeding onto one](https://i.imgur.com/nNha2Ad.gif)
 
-Work has also begun this week on refactoring existingfiles for three goals:
+https://i.imgur.com/nNha2Ad.gif
+
+Work has also begun this week on refactoring existing files for three goals:
   - Completing various outlying tasks marked TODO
   - Refactoring static namespace functions and variables within `jactorio::game` into class instances
   - Enforcing a single uniform code style
@@ -118,11 +140,15 @@ Refactoring work from last week was completed, added the ability to render sprit
 
 ![Rotating entities](https://i.imgur.com/HOAyZXy.gif)
 
+https://i.imgur.com/HOAyZXy.gif
+
 ## March 27
 
 Added the ability to manually place transport lines of arbitrary shapes in the game world. Prior to this, all transport lines were hard coded for demonstrations and testing.
 
 ![Transport line placement](https://i.imgur.com/s4M3lWK.gif)
+
+https://i.imgur.com/s4M3lWK.gif
 
 The placement logic still is not perfect as the items would occasionally get stuck in certain orientations, but the transport lines are almost complete!
 
@@ -132,11 +158,15 @@ Fixed a variety of transport line placement related bugs from last week. In addi
 
 ![Transport line removal](https://i.imgur.com/B41HE7a.gif)
 
+https://i.imgur.com/B41HE7a.gif
+
 ## April 10
 
 With transport lines being essentially complete except for optimizations which will be done later, this week's work focused on adding the first link in Factorio's supply chain: **Mining drills**.
 
 ![Mining drills](https://i.imgur.com/kZxO2Yc.gif)
+
+https://i.imgur.com/kZxO2Yc.gif
 
 They still have a few weeks of work remaining before they are complete. Being able to be rotated, removing resources after extracting a set amount and outputting onto transport belts.
 
@@ -145,6 +175,8 @@ They still have a few weeks of work remaining before they are complete. Being ab
 Some more work on mining drills this week, which are now complete. Next up is fixing a few more newly discovered bugs with how transport lines behave.
 
 ![Completed mining drills](https://i.imgur.com/2Zs9nTH.gif)
+
+https://i.imgur.com/2Zs9nTH.gif
 
 ## April 24
 
@@ -158,6 +190,8 @@ While that is underway, I improved the belts which are at the heart of every fac
 
 ![Belt grouping](https://i.imgur.com/Sz4Aoo0.gif)
 
+https://i.imgur.com/Sz4Aoo0.gif
+
 Since each belt segment is updated at constant time regardless of the number of items, it is preferred to minimize the number of segments.
 
 ## May 8
@@ -168,6 +202,8 @@ A little side addition I saw the opportunity to add this week was animations. Mo
 
 ![Animated entities](https://i.imgur.com/JpP1XWt.gif)
 
+https://i.imgur.com/JpP1XWt.gif
+
 It is by no means perfect right now, some animations run too fast and some frames are misaligned, but it will do for now.
 
 ## May 15
@@ -177,6 +213,8 @@ Completed all grouping logic for transport lines. Some bugs still remain, for ex
 Here is the same setup from May 8 but with all the features now implemented.
 
 ![Belt grouping complete](https://i.imgur.com/KexhMxE.gif)
+
+https://i.imgur.com/KexhMxE.gif
 
 Next week will be something new and exciting, inserters!
 
@@ -204,6 +242,8 @@ Added inserter logic and bugfixes.
 
 ![Inserter handling items](https://i.imgur.com/4I2Zu3J.gif)
 
+https://i.imgur.com/4I2Zu3J.gif
+
 As you can see, inserters are far prettier now compared to last week, though they still require their arms and tweaks to the calculation of items valid for pickup on transport segments, this is a work in progress.
 
 For a few months now, CI on MacOS fails with a segmentation fault. I have finally decided to properly investigate the matter by implementing stacktrace on crashes. It turned out to be an invalid OpenGL call, which occurred without an valid OpenGL context.
@@ -221,6 +261,8 @@ In addition, work began on long armed inserters, those that pickup from > 1 tile
 Corrected rendering issues surrounding entity animations this week. See the new remake of the setup from May 15 below:
 
 ![May 15 setup remake](https://i.imgur.com/iCtxIL6.gif)
+
+https://i.imgur.com/iCtxIL6.gif
 
 The rendering for the inserter arms is deferred to a later date, following weeks will see bugfixes to transport segments.
 
@@ -240,11 +282,17 @@ For the other half, the Gui was improved. Inventory slots can now be clicked in 
 
 ![Recipe searching](https://i.imgur.com/C3qKade.gif)
 
+https://i.imgur.com/aQWIGZL.gif
+
+https://i.imgur.com/C3qKade.gif
+
 ## July 10
 
 Finished nearly all of the gui work and logic for assembly machines, only the progress bar remains.
 
 ![Assembly machine gui](https://i.imgur.com/nA7UUq6.gif)
+
+https://i.imgur.com/nA7UUq6.gif
 
 The crafting logic and inserter support should be done within the next 1 - 2 weeks.
 
@@ -254,9 +302,13 @@ Completed assembly machines! They will now craft the specified recipe and return
 
 ![Assembly machine crafting](https://i.imgur.com/wsLPAwc.gif)
 
+https://i.imgur.com/wsLPAwc.gif
+
 This can be used in conjunction with existing items to achieve increased automation.
 
 ![Assembly machine automation](https://i.imgur.com/EgWXx8C.gif)
+
+https://i.imgur.com/EgWXx8C.gif
 
 ## July 24 | Renderer refactoring, depth buffering and optimizations
 
@@ -271,6 +323,8 @@ Now even when compiled in Debug configuration, a steady framerate of 60 at max z
 With the renderer improvements from last week, inserters can finally have arms! In addition, the inserters have also grown smarter, only picking up items it knows it can drop off.
 
 ![Inserter arms](https://i.imgur.com/67mDYeY.gif)
+
+https://i.imgur.com/67mDYeY.gif
 
 ## August 7 | Inserter improvements part 2
 
@@ -288,6 +342,8 @@ As of right now, the entire auto-generated world and be serialized. Support for 
 
 ![Reloading world with resource and container entity](https://i.imgur.com/S2m9aOL.gif)
 
+https://i.imgur.com/S2m9aOL.gif
+
 As it turns out, serializing was a far from trivial task, since the serialization library Cereal does not handle raw pointers. In response, post deserialization work must be done to repoint all the pointers.
 
 ## August 28 | Complete world serialization
@@ -301,6 +357,8 @@ Player data still requires serialization support and bugs still persist during t
 The entirety of the game state can now be stored and reloaded from disk.
 
 ![Saving and loading](https://i.imgur.com/P01MpWo.gif)
+
+https://i.imgur.com/P01MpWo.gif
 
 ## September 11 | Gui cleanup
 
@@ -321,6 +379,8 @@ Loading from save file is still in the works.
 The main menu is now accessible from the start and in-game. In addition, loading and saving from disk is now also complete.
 
 ![Save and load](https://i.imgur.com/z3BJMrc.gif)
+
+https://i.imgur.com/z3BJMrc.gif
 
 ## October 2 | Complete start and main menu
 
@@ -369,6 +429,8 @@ Next few weeks will be on adding configurable keybinds to finish off work on the
 The GUI for changing key bindings is nearly complete, see below:
 
 ![Keybind configuration menu](https://i.imgur.com/9zc0Lww.gif)
+
+https://i.imgur.com/9zc0Lww.gif
 
 It still needs additional work to display modifier keys and localization for the key actions; all of which *should* be done next week.
 
