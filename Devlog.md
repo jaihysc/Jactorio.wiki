@@ -4,7 +4,7 @@
 * [2020](https://github.com/jaihysc/Jactorio/wiki/Devlog-2020)
 * [2021](https://github.com/jaihysc/Jactorio/wiki/Devlog-2021)
 
-## Examining prototype and conveyor data structures | March 20
+## Examining prototype, game data structures | March 20
 
 I was thinking maybe I should redo how the prototypes are structured, so I made some graphs. It turns out the prototypes and its data are actually arranged very nicely - for reference a prototype exists for each type, i.e., each level of assembly machine, each sprite, and a data is allocated for each prototype placed.
 
@@ -12,7 +12,7 @@ I was thinking maybe I should redo how the prototypes are structured, so I made 
 
 ![Data inheritance graph](https://i.imgur.com/FV8cxQD.png)
 
-I am not happy with the data structures used to store conveyors to be updated. Conveyor data is currently stored per chunk, limiting maximum length of conveyor groups to 32 and making the logic for placement and removal very complex. It would be better off being stored in a global table since it has to iterate through all of them anyways to update them, though it presents challenges on rendering the conveyors.
+I am not happy with the data structures used to store conveyors and inserters to be updated. Conveyor data is currently stored per chunk, limiting maximum length of conveyor groups to 32 and making the logic for placement and removal more complex accounting for chunks. It would be better off being stored in a global table since it has to iterate through all of them anyways to update them, though it presents challenges on rendering the conveyors.
 
 ![Conveyor placement](https://i.imgur.com/YQL9Pi2.png)
 
